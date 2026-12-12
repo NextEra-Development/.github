@@ -34,10 +34,10 @@ Explore our **Active repositories**
 
 | Project         | Status       | Description                                                                 | GitHub Repo                                                                 |
 |-----------------|--------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| **Tiger-Bot**   | Revived (Beta) | Discord bot for server management and user interaction.                   | [GitHub](https://github.com/nexteradevelopment/Tiger-Bot)                   |
-| **MisterTube V3** | Beta         | YouTube extension with Manifest V3 for modern browsers.                   | [GitHub](https://github.com/nexteradevelopment/MisterTube-V3)               |
-| **MisterTube V2** | Legacy       | Maintained for older browser compatibility.                               | [GitHub](https://github.com/nexteradevelopment/MisterTube-V2)               |
-| **EditTube**    | Concept      | Platform connecting YouTubers with editors (planned).                      | [GitHub](https://github.com/nexteradevelopment/EditTube)                    |
+| **Tiger-Bot**   | Revived (Beta) | Discord bot for server management and user interaction.                   | [GitHub](https://github.com/NextEra-Development/Tiger-Bot)                   |
+| **MisterTube V3** | Beta         | YouTube extension (Manifest V3, Chromium).                                | [GitHub](https://github.com/NextEra-Development/MisterTube-V3)               |
+| **MisterTube V2** | Legacy       | YouTube extension (Manifest V2, Firefox).                                 | [GitHub](https://github.com/NextEra-Development/MisterTube-V2)               |
+| **EditTube**    | Active (Private) | Platform connecting YouTubers with editors.                           | [GitHub](https://github.com/NextEra-Development/EditTube)                    |
 
 ---
 
@@ -49,7 +49,7 @@ Explore our **Active repositories**
 ---
 
 ## 🤝 Get Involved  
-- **Contribute Code**: [GitHub](https://github.com/nexteradevelopment)  
+- **Contribute Code**: [GitHub](https://github.com/NextEra-Development)  
 - **Volunteer**: Assist with events or coding.  
 - **Spread the Word**: Share our mission!  
 - **Sponsor EditTube**: Help us launch our creator platform!  
