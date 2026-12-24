@@ -37,14 +37,14 @@ Explore our **Active repositories**
 | **Tiger-Bot**   | Revived (Beta) | Discord bot for server management and user interaction.                   | [GitHub](https://github.com/NextEra-Development/Tiger-Bot)                   |
 | **MisterTube V3** | Beta         | YouTube extension (Manifest V3, Chromium).                                | [GitHub](https://github.com/NextEra-Development/MisterTube-V3)               |
 | **MisterTube V2** | Legacy       | YouTube extension (Manifest V2, Firefox).                                 | [GitHub](https://github.com/NextEra-Development/MisterTube-V2)               |
-| **EditTube**    | Active (Private) | Platform connecting YouTubers with editors.                           | [GitHub](https://github.com/NextEra-Development/EditTube)                    |
+| **EditTube**    | Active (Private) | Platform connecting YouTubers with editors.                           | Private                                                                       |
 
 ---
 
 ## 🏷️ Sponsor Us  
 **Your contribution helps us build better tools!**
 
-[![NextEra Development](https://img.shields.io/badge/Buy_Us-A_Coffe-purple?style=for-the-badge&logo=buy-me-a-coffee)](buymeacoffee.com/misterbashyal)       [![Become a Patron](https://img.shields.io/badge/Become-Our_Patron-purple?style=for-the-badge&logo=patreon)](patreon.com/MisterBashyal)  
+[![NextEra Development](https://img.shields.io/badge/Buy_Us-A_Coffe-purple?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/misterbashyal)       [![Become a Patron](https://img.shields.io/badge/Become-Our_Patron-purple?style=for-the-badge&logo=patreon)](https://patreon.com/MisterBashyal)  
 
 ---
 
@@ -67,7 +67,7 @@ Explore our **Active repositories**
 
 ## 📧 Contact Us
 [![Email](https://img.shields.io/badge/Mail-D14836?style=for-the-badge&logo=envelopel&logoColor=white)](mailto:mail@nexteradevelopment.tech)
-[![Website](https://img.shields.io/badge/website-000000?style=for-the-badge)](http://nexteradevelopment.tech)
+[![Website](https://img.shields.io/badge/website-000000?style=for-the-badge)](https://nexteradevelopment.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/nexteradevelopment)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://dsg.gg/nexteradevelopment)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nexteradevelopment)
